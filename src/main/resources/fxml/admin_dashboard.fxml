@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.jobportal.controllers.AdminController" spacing="10" styleClass="root">
+    <HBox>
+        <Label text="Admin Dashboard" styleClass="title"/>
+        <Button text="Logout" onAction="#onLogout" styleClass="button"/>
+    </HBox>
+    <HBox>
+        <Label text="Total Users: " />
+        <Label fx:id="totalUsersLabel" />
+        <Label text="Total Jobs: " />
+        <Label fx:id="totalJobsLabel" />
+        <Label text="Total Applications: " />
+        <Label fx:id="totalApplicationsLabel" />
+    </HBox>
+    <TabPane>
+        <Tab text="Users">
+            <TableView fx:id="usersTable">
+                <columns>
+                    <TableColumn text="Name" prefWidth="150"/>
+                    <TableColumn text="Email" prefWidth="200"/>
+                    <TableColumn text="Role" prefWidth="100"/>
+                    <TableColumn text="Created At" prefWidth="150"/>
+                </columns>
+            </TableView>
+        </Tab>
+        <Tab text="Jobs">
+            <TableView fx:id="jobsTable">
+                <columns>
+                    <TableColumn text="Title" prefWidth="200"/>
+                    <TableColumn text="Employer" prefWidth="150"/>
+                    <TableColumn text="Location" prefWidth="150"/>
+                    <TableColumn text="Salary" prefWidth="100"/>
+                </columns>
+            </TableView>
+        </Tab>
+    </TabPane>
+</VBox>

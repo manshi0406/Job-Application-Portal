@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.jobportal.controllers.EmployerController" spacing="10" styleClass="root">
+    <HBox>
+        <Label text="Employer Dashboard" styleClass="title"/>
+        <Button text="Logout" onAction="#onLogout" styleClass="button"/>
+    </HBox>
+    <TabPane>
+        <Tab text="Post Job">
+            <VBox spacing="10">
+                <TextField fx:id="titleField" promptText="Job Title"/>
+                <TextArea fx:id="descriptionArea" promptText="Description"/>
+                <TextField fx:id="locationField" promptText="Location"/>
+                <TextField fx:id="salaryField" promptText="Salary"/>
+                <Button text="Post Job" onAction="#onPostJob" styleClass="button"/>
+            </VBox>
+        </Tab>
+        <Tab text="My Jobs">
+            <VBox>
+                <TableView fx:id="jobsTable">
+                    <columns>
+                        <TableColumn text="Title" prefWidth="200"/>
+                        <TableColumn text="Description" prefWidth="300"/>
+                        <TableColumn text="Location" prefWidth="150"/>
+                        <TableColumn text="Salary" prefWidth="100"/>
+                    </columns>
+                </TableView>
+                <Button text="View Applicants" onAction="#onViewApplicants" styleClass="button"/>
+            </VBox>
+        </Tab>
+        <Tab text="Applicants">
+            <VBox>
+                <TableView fx:id="applicantsTable">
+                    <columns>
+                        <TableColumn text="Seeker Name" prefWidth="150"/>
+                        <TableColumn text="Job Title" prefWidth="200"/>
+                        <TableColumn text="Status" prefWidth="100"/>
+                        <TableColumn text="Applied At" prefWidth="150"/>
+                    </columns>
+                </TableView>
+                <HBox>
+                    <Button text="Accept" onAction="#onAccept" styleClass="button"/>
+                    <Button text="Reject" onAction="#onReject" styleClass="button"/>
+                </HBox>
+            </VBox>
+        </Tab>
+    </TabPane>
+</VBox>

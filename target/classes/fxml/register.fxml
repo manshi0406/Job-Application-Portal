@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.jobportal.controllers.RegisterController" alignment="CENTER" spacing="10" styleClass="root">
+    <Label text="Register" styleClass="title"/>
+    <TextField fx:id="nameField" promptText="Name"/>
+    <TextField fx:id="emailField" promptText="Email"/>
+    <PasswordField fx:id="passwordField" promptText="Password"/>
+    <ChoiceBox fx:id="roleChoiceBox"/>
+    <Button fx:id="registerButton" text="Register" onAction="#onRegister" styleClass="button"/>
+    <Hyperlink fx:id="loginLink" text="Login" onMouseClicked="#onLoginLinkClicked"/>
+    <Label fx:id="errorLabel" styleClass="error"/>
+</VBox>

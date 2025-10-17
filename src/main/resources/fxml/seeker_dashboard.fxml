@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.jobportal.controllers.SeekerController" spacing="10" styleClass="root">
+    <HBox>
+        <Label text="Job Seeker Dashboard" styleClass="title"/>
+        <Button text="Logout" onAction="#onLogout" styleClass="button"/>
+    </HBox>
+    <TabPane>
+        <Tab text="Available Jobs">
+            <VBox>
+                <TableView fx:id="jobsTable">
+                    <columns>
+                        <TableColumn text="Title" prefWidth="200"/>
+                        <TableColumn text="Description" prefWidth="300"/>
+                        <TableColumn text="Location" prefWidth="150"/>
+                        <TableColumn text="Salary" prefWidth="100"/>
+                    </columns>
+                </TableView>
+                <Button text="Apply" onAction="#onApply" styleClass="button"/>
+            </VBox>
+        </Tab>
+        <Tab text="My Applications">
+            <TableView fx:id="applicationsTable">
+                <columns>
+                    <TableColumn text="Job Title" prefWidth="200"/>
+                    <TableColumn text="Status" prefWidth="100"/>
+                    <TableColumn text="Applied At" prefWidth="150"/>
+                </columns>
+            </TableView>
+        </Tab>
+    </TabPane>
+</VBox>

@@ -1,0 +1,25 @@
+# TODO for JobPortal Project
+
+- [x] Create pom.xml
+- [x] Create database/jobportal.sql
+- [x] Create MainApp.java
+- [x] Create database/DBUtil.java
+- [x] Create models/User.java
+- [x] Create models/Job.java
+- [x] Create models/Application.java
+- [x] Create controllers/LoginController.java
+- [x] Create controllers/RegisterController.java
+- [x] Create controllers/SeekerController.java
+- [x] Create controllers/EmployerController.java
+- [x] Create controllers/AdminController.java
+- [x] Create util/HashUtil.java
+- [x] Create util/FileUtil.java
+- [x] Create fxml/login.fxml
+- [x] Create fxml/register.fxml
+- [x] Create fxml/seeker_dashboard.fxml
+- [x] Create fxml/employer_dashboard.fxml
+- [x] Create fxml/admin_dashboard.fxml
+- [x] Create css/dark-theme.css
+- [x] Create README.md
+- [x] Create project_report.md
+- [x] Create powerpoint_outline.md
